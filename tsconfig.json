@@ -1,0 +1,14 @@
+{
+    "compilerOptions": {
+        "target": "ES2022",
+        "moduleResolution": "bundler",
+        "lib": ["ES2022", "DOM"],
+        "outDir": "dist",
+        "strict": true,
+        "noEmitOnError": true,
+        "module": "ES2022",
+        "types": ["@webgpu/types"]
+    },
+    "include": ["main.ts"]
+}
+
