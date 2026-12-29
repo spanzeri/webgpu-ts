@@ -15,6 +15,24 @@ The code has a simple quad (indexed and hard-coded) and simple camera movements.
 
 ![Screenshot](screenshot.png)
 
+## Run and build
+
+Note that I have no idea what I am doing here, as this is all new to me.
+
+However, I have first run: `npm run build` to make the first build.
+
+From there, I had 2 terminal windows running:
+```
+npm run watch
+npm run serve
+```
+
+The first command updates the build when the source files are changed.
+
+The second one start a python http server at localhost:8000.
+
+Note that `python3` is required.
+
 ## AI notice
 
 No code was AI generated.
